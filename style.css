@@ -98,7 +98,7 @@ nav .logo img{
   border: 1px solid grey;
   height: 300px;
   border-radius: 15px;
-  box-shadow: 1px 1px 5px 0px black;
+   box-shadow: 1px 1px 4px 0px black; 
   
 }
 .member h5{
@@ -217,12 +217,13 @@ footer .subscribe{
     font-size: 14px;
   }
   .about-us img{
-    width: 500px;
+    max-width: 500px;
+    width: 90%;
   }
   header nav {
     flex-direction: column;
     align-items: center;
-    height: auto;
+    height: 100%;
   }
 
   header nav ul {
@@ -242,12 +243,36 @@ header button{
     align-items: center;
   }
   .text-align{
-    width: 540px;
+    width: 100%;
+    height: auto;
+  }
+  .imagine{
+    width: 100%;
+  }
+  .imagine img{
+    width: 100%;
+  }
+  .text-align button{
+    margin-bottom: 20px;
   }
 
-  .members {
+  .members{
     flex-direction: column;
     align-items: center;
+    display: flex;
+
+  }
+  .member {
+    width: 90%;
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto;
+  }
+  .member img{
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
   }
 
   footer {
@@ -281,7 +306,16 @@ header button{
   .about-us h1, .our-team h3 {
     font-size: 28px;
   }
-
+  .members{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+  }
+  .member{
+    width: 90%;
+  }
+  .member img{
+    max-width: 250px;
+  }
   .member h5 {
     font-size: 20px;
   }
@@ -295,9 +329,6 @@ header button{
   body {
     font-size: 18px;
   }
-
-
-
   .about-us h1, .our-team h3 {
     font-size: 32px;
   }

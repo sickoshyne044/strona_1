@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header nav{
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+  align-items: center;
+}
+nav ul{
+  display: flex;
+
+}
+nav ul li{
+  list-style: none;
+}
+nav ul li a{
+  padding: 10px;
+  font-size: 20px;
+  color: black;
+  opacity: 0.7;
+  text-decoration: none;
+}
+nav button{
+  border-radius: 5px;
+  text-decoration: 0;
+  width: 60px;
+  height: 30px;
+  color: black;
+}
+nav button a{
+  text-decoration: 0;
+}
+nav button a {
+  text-decoration: 0;
+
+}
+.but1{
+  color: rgb(103, 103, 240);
+}
+.but2{
+  color: white;
+}
+.butt1{
+  border: none;
+}
+.butt2{
+  border: none;
+  background-color: rgb(103, 103, 240);
+
+}
+.auth-buttons{
+  margin-right: 30px;
+}
+nav .logo img{
+  width: 150px;
+}
+.about-us{
+  text-align: center;
+  margin-top: 40px;
+}
+.about-us img{
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.about-us p{
+  margin-top: 10px;
+  color: grey;
+  opacity: 0.8;
+}
+.our-team{
+  text-align: center;
+}
+.our-team h3{
+  margin-top: 40px;
+}
+.our-team p,.our-team-row p{
+  margin-top: 5px;
+  color: grey;
+  opacity: 0.8;
+  font-size: 15px;
+}
+.members{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+ padding: 20px; 
+
+}
+.member{
+  text-align: center;
+  margin: 40px;
+  border: 1px solid grey;
+  height: 300px;
+  border-radius: 15px;
+  box-shadow: 1px 1px 5px 0px black;
+  
+}
+.member h5{
+  margin-top: 10px;
+}
+.member .tit{
+  color: rgb(103, 103, 240);
+  opacity: 0.6;
+  margin-top: 15px;
+}
+.member .txt{
+  margin-top: 8px;
+}
+.member img{
+  width: 200px;
+  border-radius: 15px;
+}
+
+.work{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+.text-align{
+  width: 520px;
+  background-color: rgb(103, 103, 240);
+  height: 300px;
+  color: white;
+  text-align: center;
+
+
+}
+.imagine{
+  width: 540px;
+
+}
+.imagine img{
+  width: 550px;
+  height: 300px;
+}
+.text-align h2{
+  margin-top: 65px;
+  text-align: center;
+}
+.text-align p{
+  margin-top: 10px;
+  text-align: center;
+}
+.text-align button{
+  margin-top: 15px;
+  width:80px;
+  height: 35px;
+  background-color: white;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+footer{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 150px;
+  background-color: rgb(244, 245, 247);
+  height: 250px;
+  
+}
+
+footer .logo_1{
+width: 600px;
+display: flex;
+justify-content: center;
+margin-top: 50px;
+margin-bottom: 130px;
+}
+footer .columns{
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  margin-top: 60px;
+}
+
+.columns h4{
+  margin-bottom: 15px;
+}
+.columns p{
+  margin-top: 7px;
+}
+footer .subscribe{
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 500px;
+  margin-top: 60px;
+}
+.subscribe input{
+  margin-top: 8px;
+  border: none;
+  opacity: 0.3;
+  width: 240px;
+  height: 30px;
+}
+.subscribe p{
+  margin-top: 3px;
+}
+.subscribe h3{
+  color: rgb(103, 103, 240);
+}
+.subscribe button{
+  margin-top: 5px;
+  border: none;
+  width: 80px;
+  height: 20px;
+}
+
+@media(max-width: 767px) {
+  body {
+    font-size: 14px;
+  }
+  .about-us img{
+    width: 500px;
+  }
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  header .auth-buttons{
+  flex-direction: column;
+  margin-left: 30px;
+  display: flex;
+}
+header button{
+  margin-top: 4px;
+}
+  .work {
+    flex-direction: column;
+    align-items: center;
+  }
+  .text-align{
+    width: 540px;
+  }
+
+  .members {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  footer .columns {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  footer .subscribe {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  footer input{
+    text-align: center;
+    background-color: rgb(202, 206, 209);
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  body {
+    font-size: 16px;
+  }
+
+  .about-us h1, .our-team h3 {
+    font-size: 28px;
+  }
+
+  .member h5 {
+    font-size: 20px;
+  }
+
+  footer .columns h4 {
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    font-size: 18px;
+  }
+
+
+
+  .about-us h1, .our-team h3 {
+    font-size: 32px;
+  }
+
+  .member h5 {
+    font-size: 24px;
+  }
+
+  footer .columns h4 {
+    font-size: 22px;
+  }
+}
